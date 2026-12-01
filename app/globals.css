@@ -5,12 +5,13 @@
   Text, lines and backgrounds are shades of Azure Navy.
 */
 :root {
-  --bg: #fefdfe;
-  --surface: #ffffff;
+  --bg: #f1f6fb;
+  --surface: #fefdfe;
   --ink: #10273d;
   --muted: #4f6478;
-  --line: #dce8f3;
-  --tint: #eef5fb;
+  --line: #cddcea;
+  --tint: #e6f0f9;
+  --card-shadow: 0 1px 2px rgba(16, 39, 61, 0.06), 0 4px 12px -6px rgba(16, 39, 61, 0.12);
   --primary: #3283be;
   --primary-hover: #2a71a5;
   --on-primary: #fefdfe;
@@ -35,6 +36,7 @@
   --on-primary: #fefdfe;
   --accent: #fd614b;
   --accent-text: #fd614b;
+  --card-shadow: none;
   color-scheme: dark;
 }
 
@@ -165,6 +167,7 @@ section {
   border-radius: var(--radius);
   padding: 24px;
   color: var(--ink);
+  box-shadow: var(--card-shadow);
 }
 .card p { color: var(--muted); font-size: 0.9375rem; margin: 0; }
 .grid.four .card { border-top: 3px solid var(--primary); }

@@ -39,7 +39,7 @@ type Project = {
 const projects: Project[] = [
   {
     title: "Генерация медицинских отчётов",
-    text: "Модель по снимку предсказывает клинические признаки и на их основе пишет заключение, которое можно проверить. Код к статье в Frontiers in Medicine (на ревизии).",
+    text: "Модель по снимку предсказывает клинические признаки и на их основе пишет заключение, которое можно проверить. Код к статье в Frontiers in Medicine.",
     tags: ["PyTorch", "VLM", "YOLO"],
     href: "https://github.com/drakishev/concept-traceable-bus",
   },
