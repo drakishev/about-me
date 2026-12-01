@@ -171,6 +171,7 @@ a.card:hover { text-decoration: none; border-color: var(--accent); transform: tr
   border-radius: var(--radius);
   object-fit: cover;
   aspect-ratio: 4 / 3;
+  object-position: center 80%;
 }
 
 /* Experience / education */
