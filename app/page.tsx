@@ -1,3 +1,5 @@
+import ThemeToggle from "./ThemeToggle";
+
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const img = (name: string) => `${base}/img/${name}`;
 
@@ -92,7 +94,7 @@ const experience = [
     points: [
       "Обучил и задеплоил систему распознавания текста (OCR)",
       "Исследую детекцию: YOLOv12L, MMDetection, RTMDet, RT-DETR, Cascade R-CNN",
-      "Три статьи опубликованы, ещё одна на ревизии",
+      "Четыре статьи в научных журналах",
     ],
   },
   {
@@ -144,11 +146,17 @@ const papers = [
     venue: "Information, 2026",
     href: "https://doi.org/10.3390/info17070681",
   },
+  {
+    title: "Concept-traceable breast ultrasound report generation: a leakage-controlled evaluation of accuracy and faithfulness",
+    venue: "Frontiers in Medicine, 2026",
+    href: "https://github.com/drakishev/concept-traceable-bus",
+  },
 ];
 
 export default function Page() {
   return (
     <main>
+      <ThemeToggle />
       <header className="hero wrap">
         <div className="hero-text">
           <p className="eyebrow">Астана · удалённо</p>
@@ -166,7 +174,7 @@ export default function Page() {
           </div>
           <ul className="facts">
             <li><b>2+ года</b> в ML и компьютерном зрении</li>
-            <li><b>3 статьи</b> в журналах, ещё одна на ревизии</li>
+            <li><b>4 статьи</b> в научных журналах</li>
           </ul>
         </div>
         <img className="portrait" src={img("portrait.webp")} alt="Димаш Ракишев, портрет в костюме" width={320} height={320} />
