@@ -270,8 +270,7 @@ export default function Page() {
       </section>
 
       <footer className="wrap footer">
-        <p>Димаш Ракишев · 2026</p>
-        <div className="actions">
+        <div className="footer-links">
           <a href={links.telegram}>Telegram</a>
           <a href={links.github}>GitHub</a>
           <a href={links.linkedin}>LinkedIn</a>
